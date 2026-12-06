@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Creative Brights Technology - Corporate Website & CMS
 
 A complete Laravel 12 corporate website and administration system for **Creative Brights Technology**, built for WAMP on Windows with MySQL.
