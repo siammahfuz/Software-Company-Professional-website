@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none" role="img" aria-label="Online Course Platform interface preview 2">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071B3A"/><stop offset="1" stop-color="#0A2B5E"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8B5CF6" stop-opacity=".85"/><stop offset="1" stop-color="#0A2244"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="800" fill="#071B3A"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#9CC8FF">
+    <path d="M0 160H1200M0 320H1200M0 480H1200M0 640H1200"/>
+    <path d="M200 0V800M400 0V800M600 0V800M800 0V800M1000 0V800"/>
+  </g>
+  <circle cx="1050" cy="110" r="250" fill="#8B5CF6" opacity=".18"/>
+  <text x="72" y="86" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700" letter-spacing="4" fill="#7DB7F5">CASE STUDY · 02</text>
+  <text x="72" y="136" font-family="Sora, Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">Online Course Platform</text>
+  <rect x="72" y="170" width="1056" height="560" rx="20" fill="#0B2547" stroke="#20446F"/>
+  <rect x="72" y="170" width="1056" height="48" rx="20" fill="#0E2C54"/>
+  <rect x="72" y="198" width="1056" height="20" fill="#0E2C54"/>
+  <circle cx="104" cy="194" r="6" fill="#FF6B6B"/>
+  <circle cx="124" cy="194" r="6" fill="#FBBF24"/>
+  <circle cx="144" cy="194" r="6" fill="#34D399"/>
+  <rect x="176" y="186" width="410" height="16" rx="8" fill="#153A66"/>
+  <rect x="960" y="184" width="126" height="20" rx="10" fill="#8B5CF6" opacity=".8"/>
+  
+  <rect x="96" y="244" width="190" height="462" rx="14" fill="#0A2244"/>
+  <rect x="116" y="270" width="92" height="12" rx="6" fill="#5AA9FF"/>
+  <rect x="116" y="310" width="140" height="10" rx="5" fill="#2A5583"/><rect x="116" y="356" width="114" height="10" rx="5" fill="#2A5583"/><rect x="116" y="402" width="140" height="10" rx="5" fill="#2A5583"/><rect x="116" y="448" width="114" height="10" rx="5" fill="#2A5583"/><rect x="116" y="494" width="140" height="10" rx="5" fill="#2A5583"/>
+  <rect x="312" y="252" width="790" height="250" rx="14" fill="#0E2C54"/>
+  <rect x="336" y="276" width="470" height="152" rx="12" fill="url(#tile)"/>
+  <circle cx="571" cy="352" r="28" fill="#5AA9FF"/>
+  <path d="M563 338l22 14-22 14z" fill="#fff"/>
+  <rect x="830" y="286" width="240" height="14" rx="7" fill="#DDEBFF"/>
+  <rect x="830" y="320" width="210" height="9" rx="4" fill="#2A5583"/><rect x="830" y="346" width="182" height="9" rx="4" fill="#2A5583"/><rect x="830" y="372" width="154" height="9" rx="4" fill="#2A5583"/><rect x="830" y="398" width="126" height="9" rx="4" fill="#2A5583"/>
+  <rect x="830" y="438" width="160" height="34" rx="17" fill="#5AA9FF"/>
+  
+    <rect x="312" y="522" width="250" height="184" rx="14" fill="#0E2C54"/>
+    <rect x="330" y="542" width="214" height="82" rx="10" fill="#153A66"/>
+    <rect x="330" y="638" width="150" height="10" rx="5" fill="#DDEBFF"/>
+    <rect x="330" y="660" width="90" height="8" rx="4" fill="#5279A6"/>
+    <rect x="578" y="522" width="250" height="184" rx="14" fill="#0E2C54"/>
+    <rect x="596" y="542" width="214" height="82" rx="10" fill="#153A66"/>
+    <rect x="596" y="638" width="150" height="10" rx="5" fill="#DDEBFF"/>
+    <rect x="596" y="660" width="90" height="8" rx="4" fill="#5279A6"/>
+    <rect x="844" y="522" width="250" height="184" rx="14" fill="#0E2C54"/>
+    <rect x="862" y="542" width="214" height="82" rx="10" fill="#153A66"/>
+    <rect x="862" y="638" width="150" height="10" rx="5" fill="#DDEBFF"/>
+    <rect x="862" y="660" width="90" height="8" rx="4" fill="#5279A6"/>
+</svg>

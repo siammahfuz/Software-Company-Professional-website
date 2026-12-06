@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none" role="img" aria-label="Invoice Management interface preview 1">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071B3A"/><stop offset="1" stop-color="#0A2B5E"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F59E0B" stop-opacity=".85"/><stop offset="1" stop-color="#0A2244"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="800" fill="#071B3A"/>
+  <rect x="0" y="0" width="1200" height="800" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#9CC8FF">
+    <path d="M0 160H1200M0 320H1200M0 480H1200M0 640H1200"/>
+    <path d="M200 0V800M400 0V800M600 0V800M800 0V800M1000 0V800"/>
+  </g>
+  <circle cx="1050" cy="110" r="250" fill="#F59E0B" opacity=".18"/>
+  <text x="72" y="86" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700" letter-spacing="4" fill="#7DB7F5">CASE STUDY · 01</text>
+  <text x="72" y="136" font-family="Sora, Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">Invoice Management</text>
+  <rect x="72" y="170" width="1056" height="560" rx="20" fill="#0B2547" stroke="#20446F"/>
+  <rect x="72" y="170" width="1056" height="48" rx="20" fill="#0E2C54"/>
+  <rect x="72" y="198" width="1056" height="20" fill="#0E2C54"/>
+  <circle cx="104" cy="194" r="6" fill="#FF6B6B"/>
+  <circle cx="124" cy="194" r="6" fill="#FBBF24"/>
+  <circle cx="144" cy="194" r="6" fill="#34D399"/>
+  <rect x="176" y="186" width="410" height="16" rx="8" fill="#153A66"/>
+  <rect x="960" y="184" width="126" height="20" rx="10" fill="#F59E0B" opacity=".8"/>
+  
+  <rect x="96" y="244" width="230" height="462" rx="14" fill="#0A2244"/>
+  <rect x="118" y="272" width="104" height="12" rx="6" fill="#F59E0B"/>
+  <rect x="118" y="312" width="170" height="10" rx="5" fill="#2A5583"/><rect x="118" y="356" width="136" height="10" rx="5" fill="#2A5583"/><rect x="118" y="400" width="170" height="10" rx="5" fill="#2A5583"/><rect x="118" y="444" width="136" height="10" rx="5" fill="#2A5583"/><rect x="118" y="488" width="170" height="10" rx="5" fill="#2A5583"/>
+  <rect x="352" y="252" width="750" height="170" rx="14" fill="#0E2C54"/>
+  <rect x="376" y="276" width="180" height="14" rx="7" fill="#DDEBFF"/>
+  <rect x="376" y="312" width="640" height="9" rx="4" fill="#2A5583"/><rect x="376" y="338" width="560" height="9" rx="4" fill="#2A5583"/><rect x="376" y="364" width="480" height="9" rx="4" fill="#2A5583"/><rect x="376" y="390" width="400" height="9" rx="4" fill="#2A5583"/>
+  <rect x="352" y="442" width="470" height="264" rx="14" fill="#0E2C54"/>
+  <rect x="374" y="466" width="130" height="12" rx="6" fill="#DDEBFF"/>
+  <rect x="374" y="500" width="380" height="10" rx="5" fill="#2A5583"/><rect x="374" y="546" width="340" height="10" rx="5" fill="#2A5583"/><rect x="374" y="592" width="300" height="10" rx="5" fill="#2A5583"/><rect x="374" y="638" width="260" height="10" rx="5" fill="#2A5583"/>
+  <rect x="838" y="442" width="264" height="264" rx="14" fill="#0E2C54"/>
+  <circle cx="970" cy="556" r="58" fill="none" stroke="#1E4C7E" stroke-width="22"/>
+  <path d="M970 498a58 58 0 0 1 50 87" fill="none" stroke="#F59E0B" stroke-width="22" stroke-linecap="round"/>
+  <rect x="930" y="642" width="80" height="10" rx="5" fill="#5279A6"/>
+</svg>

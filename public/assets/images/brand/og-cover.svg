@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-label="Creative Brights Technology">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071B3A"/>
+      <stop offset="1" stop-color="#0A2B5E"/>
+    </linearGradient>
+    <linearGradient id="ogAccent" x1="700" y1="80" x2="1100" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1685FF" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#0756D8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <circle cx="1010" cy="120" r="340" fill="url(#ogAccent)"/>
+  <g opacity="0.16" stroke="#8CC4FF">
+    <path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200"/>
+    <path d="M120 0V630M360 0V630M600 0V630M840 0V630M1080 0V630"/>
+  </g>
+  <rect x="90" y="86" width="84" height="84" rx="24" fill="#0756D8"/>
+  <path d="M117 135.5C117 121.5 127.5 110 140 110C147 110 153 113.5 157 119L146.5 128C144.8 125.9 142.6 124.8 140 124.8C133.4 124.8 128.2 129.8 128.2 135.5C128.2 141.2 133.4 146.2 140 146.2C142.6 146.2 144.8 145.1 146.5 143L157 152C153 157.5 147 161 140 161C127.5 161 117 149.5 117 135.5Z" fill="white"/>
+  <text x="90" y="252" font-family="Sora, Manrope, Segoe UI, sans-serif" font-size="64" font-weight="700" fill="white">Creative Brights</text>
+  <text x="92" y="296" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="600" letter-spacing="9" fill="#6FB4FF">TECHNOLOGY</text>
+  <text x="90" y="380" font-family="Sora, Manrope, Segoe UI, sans-serif" font-size="42" font-weight="600" fill="#EAF3FF">Engineering digital excellence.</text>
+  <text x="90" y="432" font-family="Inter, Segoe UI, sans-serif" font-size="24" fill="#A9C6E8">Custom software, web platforms and digital products</text>
+  <text x="90" y="468" font-family="Inter, Segoe UI, sans-serif" font-size="24" fill="#A9C6E8">for businesses across the globe.</text>
+  <rect x="90" y="520" width="290" height="56" rx="28" fill="#1685FF"/>
+  <text x="235" y="556" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600" fill="white">creativebrightstechnology.com</text>
+</svg>

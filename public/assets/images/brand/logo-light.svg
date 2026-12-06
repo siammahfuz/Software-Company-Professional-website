@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="56" viewBox="0 0 280 56" fill="none" role="img" aria-label="Creative Brights Technology">
+  <defs>
+    <linearGradient id="cbLogoGradientLight" x1="4" y1="4" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55B0FF"/>
+      <stop offset="1" stop-color="#1685FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="48" height="48" rx="14" fill="url(#cbLogoGradientLight)"/>
+  <path d="M19 33.5C19 27.7 23.3 23 29 23C32.4 23 35.2 24.5 37 26.8L32.9 30.1C32.1 29.2 31 28.6 29.7 28.6C26.9 28.6 24.8 30.8 24.8 33.5C24.8 36.2 26.9 38.4 29.7 38.4C31.1 38.4 32.2 37.8 33 36.9L37.1 40.1C35.2 42.5 32.4 44 29 44C23.3 44 19 39.3 19 33.5Z" fill="white"/>
+  <path d="M30 23H36.5C40.6 23 43.5 25 43.5 28.3C43.5 30.5 42.3 32 40.4 32.7C42.7 33.3 44 35 44 37.3C44 41.2 40.8 43.5 36.3 43.5H30V23ZM35.6 31C37.3 31 38.3 30.2 38.3 28.9C38.3 27.6 37.3 26.9 35.6 26.9H34.7V31H35.6ZM36 39.8C37.9 39.8 39 38.9 39 37.4C39 35.9 37.9 35.1 36 35.1H34.7V39.8H36Z" fill="#D6ECFF"/>
+  <text x="62" y="26" font-family="Sora, Manrope, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Creative Brights</text>
+  <text x="63" y="43" font-family="Inter, Segoe UI, sans-serif" font-size="8.5" font-weight="600" letter-spacing="3.1" fill="#9FC3EA">TECHNOLOGY</text>
+</svg>

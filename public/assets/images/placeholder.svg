@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none" role="img" aria-label="Image placeholder">
+  <defs>
+    <linearGradient id="phGradient" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B2E66"/>
+      <stop offset="1" stop-color="#071B3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#phGradient)"/>
+  <g opacity="0.15" stroke="#6FB4FF">
+    <path d="M0 200H1200M0 400H1200M0 600H1200M300 0V800M600 0V800M900 0V800"/>
+  </g>
+  <circle cx="600" cy="360" r="92" fill="#0756D8" fill-opacity="0.55"/>
+  <path d="M556 392L590 350L616 380L640 352L686 408H556V392Z" fill="#BFE0FF"/>
+  <circle cx="628" cy="330" r="16" fill="#BFE0FF"/>
+  <text x="600" y="490" text-anchor="middle" font-family="Sora, Segoe UI, sans-serif" font-size="34" font-weight="600" fill="#EAF3FF">Creative Brights Technology</text>
+  <text x="600" y="532" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="20" fill="#8FB4DD">Project visual</text>
+</svg>

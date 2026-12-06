@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="Creative Brights Technology">
+  <defs>
+    <linearGradient id="favGradient" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1685FF"/>
+      <stop offset="1" stop-color="#0756D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#favGradient)"/>
+  <path d="M14 36.5C14 27.4 21 20 29.5 20C35 20 39.5 22.4 42.3 26.1L35.8 31.4C34.6 30 32.8 29 30.6 29C26.2 29 22.7 32.4 22.7 36.5C22.7 40.6 26.2 44 30.6 44C32.8 44 34.6 43 35.8 41.6L42.3 46.8C39.5 50.6 35 53 29.5 53C21 53 14 45.6 14 36.5Z" fill="white"/>
+  <path d="M31 20H41.5C48.2 20 52.8 23.2 52.8 28.4C52.8 31.9 50.9 34.2 47.8 35.3C51.5 36.3 53.6 39 53.6 42.7C53.6 48.9 48.5 52.5 41.3 52.5H31V20ZM39.9 32.8C42.7 32.8 44.3 31.5 44.3 29.4C44.3 27.3 42.7 26.2 39.9 26.2H38.5V32.8H39.9ZM40.6 46.7C43.7 46.7 45.4 45.3 45.4 42.9C45.4 40.5 43.7 39.2 40.6 39.2H38.5V46.7H40.6Z" fill="#C6E4FF"/>
+</svg>
